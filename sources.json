@@ -1,7 +1,7 @@
 {
-  "version": "0.24.1",
+  "version": "0.24.3",
   "hashes": {
-    "x86_64": "sha256-T7PFSMjBWQJS4XRzBlkljAO6MfEnKjP/FGaF03NyDU8=",
-    "aarch64": "sha256-/j8LenDEQCle37cM4HPJKMuUfpIgPjYFijAJ2FQgMLw="
+    "x86_64": "sha256-uDRL18e5j9s841iulzs5q9Mdp+lECJRqYi5ynDsqblc=",
+    "aarch64": "sha256-FRDW0RVRT4xDqTUnbQRVjprBCcQrA6gPMoJJljMbk+o="
   }
 }
